@@ -1,0 +1,29 @@
+# Snort – Installation and Configuration Guide
+
+## Overview
+
+This documentation provides a step-by-step guide to installing, configuring, and testing Snort on Ubuntu Linux.
+
+Snort is an open-source network intrusion detection and prevention system (IDS/IPS) used to monitor network traffic, detect suspicious activities, and identify potential security threats.
+
+## Objectives
+
+- Understand the basic functionality of Snort.
+- Install Snort on Ubuntu Linux.
+- Configure Snort for network traffic monitoring.
+- Create and implement custom detection rules.
+- Test Snort using network traffic.
+- Troubleshoot common installation and configuration errors.
+
+## Environment
+
+- Operating System: Ubuntu Linux
+- Tool: Snort
+- Version: Snort 3
+- Virtualization: VMware Workstation
+
+## Repository Contents
+
+This repository covers installation, configuration, custom rule creation, testing, verification, and troubleshooting procedures.
+
+**Purpose:** To create a practical reference guide for cybersecurity students, beginners, and security enthusiasts.
